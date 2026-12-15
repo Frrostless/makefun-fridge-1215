@@ -17,9 +17,9 @@ the brief's own words as its joke; the food is evidence, not the punchline.
 import os
 
 ENTRY = (
-    "Your sister wrote DO NOT TOUCH on that soup. You smoothed the "
-    "surface after. I cannot unsee the spoon marks, and by breakfast, "
-    "neither can she."
+    "Your daughter asked if you still come down here at night. I said "
+    "nothing, which she took correctly. She now leaves you the small "
+    "fork on purpose."
 )
 
 
