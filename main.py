@@ -17,9 +17,8 @@ the brief's own words as its joke; the food is evidence, not the punchline.
 import os
 
 ENTRY = (
-    "Your daughter asked if you still come down here at night. I said "
-    "nothing, which she took correctly. She now leaves you the small "
-    "fork on purpose."
+    "I have kept your leftovers through four breakups and one flood. "
+    "Prop me open with your knee again and I am transferring to the garage."
 )
 
 
