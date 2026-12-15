@@ -17,8 +17,9 @@ the brief's own words as its joke; the food is evidence, not the punchline.
 import os
 
 ENTRY = (
-    "I have kept your leftovers through four breakups and one flood. "
-    "Prop me open with your knee again and I am transferring to the garage."
+    "The freezer and I have a bet on that ice cream. He says Friday. "
+    "I said tonight, based on your face. Please do not make me lose to "
+    "my own brother."
 )
 
 
