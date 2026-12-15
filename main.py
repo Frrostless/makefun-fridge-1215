@@ -17,9 +17,9 @@ the brief's own words as its joke; the food is evidence, not the punchline.
 import os
 
 ENTRY = (
-    "You promised your doctor 'no more midnight snacks,' then asked me "
-    "to hide the evidence behind the spinach. It is there. "
-    "We are both lying now."
+    "Your sister wrote DO NOT TOUCH on that soup. You smoothed the "
+    "surface after. I cannot unsee the spoon marks, and by breakfast, "
+    "neither can she."
 )
 
 
